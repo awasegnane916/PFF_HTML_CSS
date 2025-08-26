@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscription</title>
+  <link rel="stylesheet" href="css/inscription.css">
+</head>
+<body>
+  <header>
+    <div class="nav-buttons">
+      <a href="connexion.html">Se connecter</a>
+      <a href="inscription.html">S’inscrire</a>
+    </div>
+  </header>
+
+  <main>
+    <h2>Inscription</h2>
+    <form onsubmit="return redirigerConnexion(event)">
+      <input type="text" name="nom" placeholder="Nom" required>
+      <input type="text" name="prenom" placeholder="Prénom" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="password" name="password" placeholder="Mot de passe" required>
+      <button type="submit">S’inscrire</button>
+    </form>
+  </main>
+
+  <script>
+    function redirigerConnexion(event) {
+      event.preventDefault();
+      alert("Inscription réussie !");
+      window.location.href = "connexion.html";
+      return false;
+    }
+  </script>
+</body>
+</html>

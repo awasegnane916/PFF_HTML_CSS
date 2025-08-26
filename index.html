@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Connexion</title>
+  <link rel="stylesheet" href="css/connexion.css">
+</head>
+<body>
+  <header>
+    <div class="nav-buttons">
+      <a href="connexion.html">Se connecter</a>
+      <a href="inscription.html">S’inscrire</a>
+    </div>
+  </header>
+
+  <main>
+    <h2>Connexion</h2>
+    <form action="traitement_connexion.php" method="POST">
+      <input type="email" name="email" placeholder="Adresse email" required>
+      <input type="password" name="password" placeholder="Mot de passe" required>
+      <button type="submit">Se connecter</button>
+      <p><a href="#">Mot de passe oublié ?</a></p>
+    </form>
+  </main>
+</body>
+</html>
